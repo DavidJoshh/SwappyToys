@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Orbit Rover",
+      "category": "STEM",
+      "price": 229.9,
+      "rating": 4.9,
+      "badge": "Bestseller",
+      "age": "6+",
+      "description": "Build, explore and program an adorable rover for out-of-this-world adventures.",
+      "image": "https://images.unsplash.com/photo-1558060370-d8cc9a4db81c?auto=format&fit=crop&w=900&q=85",
+      "accent": "#ffb703"
+    },
+    {
+      "id": 2,
+      "name": "Rainbow Blocks",
+      "category": "Creative",
+      "price": 179.9,
+      "rating": 4.8,
+      "badge": "New",
+      "age": "3+",
+      "description": "Soft-edged wooden blocks in every happy color for limitless little builds.",
+      "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=85",
+      "accent": "#ff6b6b"
+    },
+    {
+      "id": 3,
+      "name": "Pocket Explorer",
+      "category": "Outdoor",
+      "price": 149.9,
+      "rating": 4.7,
+      "badge": "Top pick",
+      "age": "5+",
+      "description": "A kid-sized adventure kit for backyard discoveries and curious explorers.",
+      "image": "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=900&q=85",
+      "accent": "#73d2de"
+    },
+    {
+      "id": 4,
+      "name": "Cosmic Puzzle",
+      "category": "Brainy",
+      "price": 119.9,
+      "rating": 4.9,
+      "badge": "Family fun",
+      "age": "8+",
+      "description": "A glow-at-night 300-piece puzzle that makes learning about space magical.",
+      "image": "https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=900&q=85",
+      "accent": "#8b7cf6"
+    },
+    {
+      "id": 5,
+      "name": "Snuggle Cloud",
+      "category": "Plush",
+      "price": 139.9,
+      "rating": 4.8,
+      "badge": "Cozy",
+      "age": "0+",
+      "description": "A super-soft cloud friend with a tiny smile and a reassuringly squishy shape.",
+      "image": "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=900&q=85",
+      "accent": "#66cdaa"
+    },
+    {
+      "id": 6,
+      "name": "Tumblebot Mini",
+      "category": "STEM",
+      "price": 209.9,
+      "rating": 4.6,
+      "badge": "Screen-free",
+      "age": "7+",
+      "description": "A friendly coding companion that follows simple direction cards and silly missions.",
+      "image": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=900&q=85",
+      "accent": "#f78fb3"
+    }
+  ],
+  "orders": [],
+  "subscribers": [],
+  "swaps": [],
+  "paymentAttempts": [],
+  "paymentDeliveries": []
+}

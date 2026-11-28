@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Swap checkout cancelled</title>
+    <style>
+        body {
+            margin: 0;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            background: #fffaf2;
+            color: #26383b;
+            font-family: Arial;
+            text-align: center
+        }
+
+        .card {
+            max-width: 520px;
+            padding: 36px
+        }
+
+        .mark {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: #ffc84a;
+            display: grid;
+            place-items: center;
+            font-size: 48px;
+            margin: auto
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            background: #26383b;
+            color: white;
+            padding: 14px 22px;
+            border-radius: 24px;
+            text-decoration: none
+        }
+
+        code {
+            display: block;
+            margin-top: 12px;
+            word-break: break-all
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <div class="mark">×</div>
+        <h1>Checkout cancelled</h1>
+        <p>No successful payment is confirmed. Your swap details remain available for a safe retry.</p>
+        <code id="attempt"></code>
+        <a href="/">Return to Swappy</a>
+    </main>
+    <script>
+        const attempt = new URLSearchParams(location.search).get('attempt');
+        if (attempt) document.querySelector('#attempt').textContent = 'Swap reference: ' + attempt;
+    </script>
+</body>
+
+</html>

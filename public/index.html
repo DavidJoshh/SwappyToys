@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fffaf0" />
+  <title>Swappy Toys — Play has no limits</title>
+  <meta name="description" content="Bright, thoughtful toys for curious minds and joyful play." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Fredoka:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span>✨ Free shipping on orders over ₱2,500</span><button aria-label="Close announcement" id="closeAnnouncement">×</button></div>
+  <header class="header">
+    <a class="logo" href="#" aria-label="Swappy Toys home"><span class="logo-mark">★</span><span>swappy<span>toys</span></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg></button>
+      <button class="cart-button" id="cartOpen" aria-label="Open shopping cart"><span>Cart</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Made for big imaginations</p>
+        <h1>Small toys.<br><em>Huge adventures.</em></h1>
+        <p class="hero-text">Discover joyful playthings that spark curiosity, build confidence, and make every day feel a little more magical.</p>
+        <div class="hero-actions"><a class="primary-button" href="#shop">Explore toys <span>→</span></a><a class="text-button" href="#about">Why Swappy?</a></div>
+        <div class="trust-row"><div class="avatars"><span>🌈</span><span>🚀</span><span>🧸</span></div><div><strong>4.9 out of 5</strong><small>by 2,000+ happy families</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Illustrated toys">
+        <div class="sun"><span>12</span><span>×</span><span>4</span></div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-character"><div class="ear left"></div><div class="ear right"></div><div class="face"><span class="eye left-eye"></span><span class="eye right-eye"></span><span class="smile"></span></div><div class="body"><span class="star">★</span></div></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✦</div><div class="spark spark-three">✦</div>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Find their favorite</p><h2>Shop by play style</h2></div><a href="#shop" class="text-button">View all toys →</a></div>
+      <div class="category-grid">
+        <button class="category-card purple" data-category="Creative"><span class="category-icon">🧱</span><div><h3>Build & create</h3><p>Make something marvelous</p></div><b>→</b></button>
+        <button class="category-card coral" data-category="STEM"><span class="category-icon">🚀</span><div><h3>Explore & learn</h3><p>Big ideas start here</p></div><b>→</b></button>
+        <button class="category-card mint" data-category="Outdoor"><span class="category-icon">🌿</span><div><h3>Move & discover</h3><p>Adventure awaits outside</p></div><b>→</b></button>
+        <button class="category-card yellow" data-category="Plush"><span class="category-icon">☁️</span><div><h3>Hug & cuddle</h3><p>Soft friends for little ones</p></div><b>→</b></button>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Swappy favorites</p><h2>Most loved toys</h2></div><div class="filter-pills" id="filterPills"><button class="active" data-category="All">All</button><button data-category="STEM">STEM</button><button data-category="Creative">Creative</button><button data-category="Outdoor">Outdoor</button><button data-category="Brainy">Brainy</button><button data-category="Plush">Plush</button></div></div>
+      <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="Search for toys, categories or ideas…" aria-label="Search products"/><button id="searchClose" aria-label="Close search">×</button></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="story-section" id="about">
+      <div class="story-art"><div class="story-card card-a">100%<small>kid-approved</small></div><div class="story-planet">🌎</div><div class="story-card card-b">Safe &<small>thoughtful</small></div></div>
+      <div class="story-copy"><p class="eyebrow"><span></span> Our little mission</p><h2>Play with purpose.<br><em>Wonder without limits.</em></h2><p>We choose toys that invite open-ended play, encourage connection, and keep quality front and center. Less screen time. More imagination time.</p><div class="feature-list"><div><b>✓</b><span><strong>Thoughtfully sourced</strong><small>Materials chosen with care</small></span></div><div><b>✓</b><span><strong>Screen-free fun</strong><small>Play that stays in the moment</small></span></div></div></div>
+    </section>
+
+    <section class="newsletter"><div><p class="eyebrow"><span></span> Join the club</p><h2>Good news &<br><em>great play ideas</em></h2></div><form id="newsletterForm"><label for="email">Email address</label><div><input id="email" type="email" placeholder="you@example.com" required /><button type="submit">Join the fun →</button></div><p id="newsletterMessage" role="status"></p></form></section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">★</span><span>swappy<span>toys</span></span></a><p>Making play brighter, one tiny adventure at a time.</p><div><a href="#shop">Shop</a><a href="#about">About</a><a href="mailto:hello@swappytoys.example">Contact</a></div><small>© 2026 Swappy Toys</small></footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart"><div class="cart-header"><div><p class="eyebrow"><span></span> Your picks</p><h2>Shopping cart</h2></div><button id="cartClose" aria-label="Close cart">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="cart-total"><span>Total</span><strong id="cartTotal">₱0.00</strong></div><button id="checkoutButton" class="primary-button">Checkout <span>→</span></button></div></aside>
+  <div class="overlay" id="overlay"></div>
+
+  <dialog id="productDialog" class="product-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
+  <dialog id="checkoutDialog" class="checkout-dialog"><button class="dialog-close" id="checkoutClose" aria-label="Close">×</button><div id="checkoutContent"></div></dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

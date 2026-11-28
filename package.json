@@ -1,0 +1,17 @@
+{
+  "name": "swappy-toys",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A colorful, beginner-friendly toy store website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@carts1024/velo-sdk": "^1.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0"
+  }
+}
