@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swappy — Swap toys. Share joy.</title>
+  <meta name="theme-color" content="#fffaf2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="swap.css" />
+  <link rel="stylesheet" href="swap-wallet.css" />
+  <link rel="stylesheet" href="swap-final.css" />
+</head>
+<body>
+  <div class="announcement"><span>NEW</span> Trade what they’ve outgrown. Unlock their next adventure. <button id="announceClose" aria-label="Close">×</button></div>
+  <header>
+    <a class="brand" href="#"><span class="brand-mark">↔</span><span>swappy<span>toys</span></span></a>
+    <nav><a href="#how">How it works</a><a href="#market">Swap market</a><a href="#stellar">Stellar</a></nav>
+    <div class="header-actions"><button class="credit-pill"><span>Bonus credit</span><strong id="headerCredit">0.00 XLM</strong></button><button class="wallet-button" id="walletControlButton" type="button"><span class="wallet-button-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h15a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h13"/><path d="M15 12.5h6"/><circle cx="15" cy="12.5" r=".7" fill="currentColor" stroke="none"/></svg></span><span class="wallet-button-copy"><span class="wallet-control-label" id="walletControlLabel">Connect wallet</span><span class="wallet-control-meta" id="walletControlMeta">Stellar Testnet</span></span></button><button class="wallet-copy-button" id="walletCopyButton" type="button" aria-label="Copy wallet address" title="Copy wallet address" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button><velo-wallet class="wallet-runtime" id="stellar-wallet" project-key="vw_pk_VEnZ2buySLaZCAzgQ7YhPCwCq2Yj2IeT" api-base="https://www.velo-build.dev" aria-hidden="true"></velo-wallet></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> Powered by Stellar blockchain</p>
+        <h1>The toy they grew out of<br>could unlock <em>new joy.</em></h1>
+        <p>Choose a toy, show us yours, and Swappy handles the value difference fairly.</p>
+        <a class="primary" href="#market">Start a swap <span>→</span></a>
+        <div class="trust"><div class="faces"><span>👧</span><span>👦</span><span>🧒</span></div><div><strong>Trusted by 12,000+ families</strong><small>Safe swaps. Clear values. Happy play.</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="toy-card old-card"><span class="condition-tag">2ND HAND</span><div class="toy-emoji">🧸</div><strong>Bear Buddy</strong><small>Estimated value</small><b>120.00 XLM</b></div>
+        <div class="swap-badge">↔</div>
+        <div class="toy-card new-card"><span class="condition-tag">BRAND NEW</span><div class="toy-emoji">🚀</div><strong>Orbit Rover</strong><small>Swap value</small><b>229.90 XLM</b></div>
+        <div class="stellar-stamp"><span>✦</span><small>Verified on</small><strong>stellar</strong></div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="section-title"><p class="kicker"><span></span> Easy, fair, transparent</p><h2>Three steps to a new adventure</h2></div>
+      <div class="steps">
+        <article><b>01</b><div class="step-icon coral">🧸</div><h3>Choose your next toy</h3><p>Browse by play style and pick a brand-new or secondhand find.</p></article>
+        <article><b>02</b><div class="step-icon yellow">📸</div><h3>Show us what you have</h3><p>Upload a clear photo and tell us whether your toy is still like new or loved.</p></article>
+        <article><b>03</b><div class="step-icon mint">⭐</div><h3>Pay, credit or swap</h3><p>Settle the difference with Stellar or receive bonus credit for a future swap.</p></article>
+      </div>
+    </section>
+
+    <section class="swap-builder" id="market">
+      <div class="builder-heading"><div><p class="kicker"><span></span> Build your swap</p><h2>What would they love next?</h2></div><div class="progress"><span class="active">1</span><i></i><span id="progressTwo">2</span><i></i><span id="progressThree">3</span></div></div>
+
+      <div class="builder-layout">
+        <aside class="toy-panel">
+          <div class="panel-heading"><h3>1. Choose a toy</h3><span id="productCount">0 toys</span></div>
+          <div class="category-tabs" id="categoryTabs"><button class="active" data-category="All">All</button><button data-category="Legendary">Legendary</button><button data-category="Collector">Collector</button><button data-category="STEM">STEM</button><button data-category="Creative">Creative</button><button data-category="Outdoor">Outdoor</button><button data-category="Plush">Plush</button></div>
+          <div class="toy-list" id="toyList"></div>
+        </aside>
+
+        <section class="upload-panel">
+          <div class="panel-heading"><h3>2. Add your toy</h3><span id="stepStatus">Photo required</span></div>
+          <div class="photo-drop" id="photoDrop">
+            <input id="toyPhotoUpload" type="file" accept="image/*" />
+            <input id="toyPhotoCamera" type="file" accept="image/*" capture="environment" />
+            <img id="photoPreview" alt="Preview of your toy" />
+            <div class="upload-empty" id="uploadEmpty"><span>＋</span><strong>Add a clear photo of your toy</strong><small>Use an existing image or open the camera</small></div>
+            <div class="photo-actions">
+              <button type="button" id="uploadPhotoButton">Upload picture</button>
+              <button type="button" id="cameraPhotoButton">Take a picture</button>
+            </div>
+          </div>
+          <label class="toy-name">Your toy name<input id="yourToyName" type="text" placeholder="Example: Blue robot car" /></label>
+          <fieldset class="condition-choice"><legend>Condition</legend><label><input type="radio" name="condition" value="brandnew" /><span><b>Brand new</b><small>Unused, original packaging</small></span></label><label><input type="radio" name="condition" value="secondhand" checked /><span><b>Secondhand</b><small>Gently used, fully working</small></span></label></fieldset>
+          <div class="condition-detail"><label for="conditionRange">Overall condition</label><input id="conditionRange" type="range" min="40" max="100" value="75" /><div><span>Needs love</span><strong id="conditionValue">75% good</strong><span>Like new</span></div></div>
+          <button class="estimate-button" id="estimateButton" disabled>Estimate my toy <span>→</span></button>
+        </section>
+
+        <aside class="result-panel" id="resultPanel">
+          <div class="panel-heading"><h3>3. Swap result</h3><span class="live-dot">Live value</span></div>
+          <div class="empty-result" id="emptyResult"><span>↔</span><h4>Ready when you are</h4><p>Choose a toy and estimate yours to see the value difference.</p></div>
+          <div class="swap-result" id="swapResult" hidden>
+            <div class="value-row"><div><small>Your toy</small><strong id="yourValue">0.00 XLM</strong></div><span>+</span><div><small>Difference</small><strong id="differenceValue">0.00 XLM</strong></div></div>
+            <div class="selected-summary"><img id="selectedImage" alt=""><div><small>Swapping for</small><strong id="selectedName">—</strong><span id="selectedPrice">0.00 XLM</span></div></div>
+            <div class="outcome-box" id="outcomeBox"></div>
+            <button class="stellar-button" id="stellarButton"><span class="stellar-logo">✦</span><span id="stellarButtonText">Connect Stellar wallet</span><b>→</b></button>
+            <div class="ledger" id="ledger"><span>On-chain network</span><strong>Stellar Testnet</strong></div>
+            <button class="confirm-button" id="confirmButton" disabled>Open Velo hosted checkout</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stellar-section" id="stellar">
+      <div><p class="kicker"><span></span> Built on Stellar</p><h2>Fair value.<br><em>Global settlement.</em></h2></div>
+      <div class="stellar-copy"><p>Price differences and bonus credits are recorded transparently on the Stellar network. Fast, low-cost and ready for Filipino families.</p><div class="stellar-features"><span><b>⚡</b>Fast</span><span><b>XLM</b>Low-cost</span><span><b>◎</b>Transparent</span></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">↔</span><span>swappy<span>toys</span></span></a><p>Pass on the play. Keep the joy moving.</p><div><a href="#how">How it works</a><a href="#market">Swap toys</a><a href="#stellar">Stellar</a></div><small>© 2026 Swappy Toys</small></footer>
+
+  <dialog id="confirmDialog" class="confirm-dialog"><button id="dialogClose" class="dialog-close">×</button><div id="confirmContent"></div></dialog>
+  <dialog id="messageDialog" class="confirm-dialog" aria-labelledby="messageDialogTitle">
+    <button id="messageDialogClose" class="dialog-close" aria-label="Close message signing dialog">×</button>
+    <div class="message-signing-content">
+      <p class="kicker"><span></span> Stellar Testnet</p>
+      <h2 id="messageDialogTitle">Sign a message</h2>
+      <p>This message only checks that your wallet can sign. It is not a transaction, moves no funds, and is not submitted or verified by Swappy.</p>
+      <pre id="messageSigningPrompt"></pre>
+      <button class="primary" id="requestMessageSignature">Request message signature <span>→</span></button>
+      <p id="messageSigningStatus" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="https://www.velo-build.dev/wallets/v1/velo-wallet.js"></script>
+  <script src="swap.js"></script>
+</body>
+</html>

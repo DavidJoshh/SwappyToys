@@ -1,0 +1,184 @@
+.header-actions {
+  align-items: center;
+}
+
+.wallet-runtime {
+  display: none !important;
+}
+
+.wallet-button {
+  display: inline-flex;
+  min-width: 164px;
+  min-height: 48px;
+  padding: 5px 14px 5px 7px;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #cbd9d5;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(38 56 59 / 8%);
+  color: var(--ink);
+  text-align: left;
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.wallet-button:hover {
+  border-color: #75cdb6;
+  background: #f7fcfa;
+  box-shadow: 0 3px 12px rgb(38 56 59 / 12%);
+}
+
+.wallet-button:focus-visible,
+.wallet-copy-button:focus-visible {
+  outline: 3px solid #75cdb6;
+  outline-offset: 3px;
+}
+
+.wallet-button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.wallet-button-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 6px;
+  background: #e8f4ef;
+  color: #286957;
+}
+
+.wallet-button-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.wallet-button-copy {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.wallet-control-label {
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wallet-control-meta {
+  color: #647574;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.wallet-copy-button {
+  display: grid;
+  width: 44px;
+  height: 48px;
+  flex: 0 0 auto;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+}
+
+.wallet-copy-button[hidden] {
+  display: none;
+}
+
+.wallet-copy-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.message-signing-content {
+  display: grid;
+  gap: 14px;
+}
+
+.message-signing-content h2 {
+  margin: 0;
+}
+
+.message-signing-content > p:not(.kicker) {
+  line-height: 1.55;
+}
+
+#messageSigningPrompt {
+  max-height: 160px;
+  margin: 0;
+  overflow: auto;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  font: 12px/1.6 ui-monospace, Consolas, monospace;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+#messageSigningStatus {
+  min-height: 1.5em;
+  margin: 0;
+  color: #536365;
+}
+
+#requestMessageSignature:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (max-width: 700px) {
+  header {
+    gap: 10px;
+  }
+
+  .header-actions {
+    min-width: 0;
+    gap: 5px;
+  }
+
+  .wallet-button {
+    min-width: 0;
+    max-width: min(150px, 40vw);
+    min-height: 42px;
+    gap: 8px;
+    padding: 4px 8px 4px 6px;
+  }
+
+  .wallet-button-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .wallet-control-label {
+    max-width: 82px;
+  }
+
+  .wallet-control-meta {
+    display: none;
+  }
+
+  .wallet-copy-button {
+    width: 38px;
+    height: 42px;
+  }
+
+  .stellar-section > * {
+    min-width: 0;
+  }
+
+  .stellar-features {
+    flex-wrap: wrap;
+  }
+
+  .wallet-button {
+    font-size: 11px;
+  }
+}
